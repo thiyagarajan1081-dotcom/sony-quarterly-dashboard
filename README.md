@@ -6,9 +6,9 @@ A one-page dashboard built in **Looker Studio** for a business analytics assignm
 
 ## Live dashboard
 
-[Open the dashboard in Looker Studio](PASTE-YOUR-LOOKER-STUDIO-LINK-HERE)
+[Open the dashboard in Looker Studio](https://datastudio.google.com/reporting/afd7f8f2-e453-472d-99f2-f1f501ce1ff4)
 
-![Dashboard screenshot](images/dashboard.png)
+![Dashboard screenshot](dashboard.png)
 
 ## What the dashboard shows
 
@@ -72,4 +72,4 @@ Please check figures against Sony's official filings before reusing them. Compan
 
 ## Author
 
-[Your name] | [Your course and college] | [LinkedIn profile link]
+Thiyagarajan M S | M S Ramaiah Institute Of Technology | www.linkedin.com/in/thiyagarajanms
