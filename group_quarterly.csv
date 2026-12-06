@@ -1,0 +1,8 @@
+quarter,quarter_end,months,sales_yen_bn,operating_income_yen_bn,op_margin_pct,net_income_yen_bn,basis,confidence,source_note
+Q4 FY2024,2025-03-31,Jan-Mar 2025,2804.9,215.2,7.7,,continuing operations (restated),high,Sony Q4 FY2025 results deck (prior-year column)
+Q1 FY2025,2025-06-30,Apr-Jun 2025,2621.6,340.0,13.0,,"DERIVED: FY2025 minus Q2, Q3, Q4",low,"My arithmetic, not a reported figure; depends on the Q3 figures below"
+Q2 FY2025,2025-09-30,Jul-Sep 2025,3107.9,429.0,13.8,311.4,continuing operations,high,Sony Q2 FY2025 results presentation (via MarketScreener)
+Q3 FY2025,2025-12-31,Oct-Dec 2025,3713.7,515.0,13.9,,basis not confirmed,medium-low,Zacks/Finviz article ('total revenues'; operating income rounded to 515); verify vs Sony
+Q4 FY2025,2026-03-31,Jan-Mar 2026,3036.4,163.5,5.4,,continuing operations,high,Sony Q4 FY2025 results (SEC 6-K / InvestGame)
+Q1 FY2026,2026-06-30,Apr-Jun 2026,,,,,not collected,,Group totals for this quarter not found
+Q2 FY2026,2026-09-30,Jul-Sep 2026,3429.4,622.3,18.1,449.6,continuing operations,high,"Sony Q2 FY2026 results, 5 Nov 2026"

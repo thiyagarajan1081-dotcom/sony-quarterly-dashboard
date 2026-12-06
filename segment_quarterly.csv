@@ -1,0 +1,26 @@
+quarter,quarter_end,months,segment,sales_yen_bn,operating_income_yen_bn,op_margin_pct,confidence,source_note
+Q4 FY2023,2024-03-31,Jan-Mar 2024,G&NS,1097.3,106.0,9.7,medium,Zacks / Benzinga
+Q4 FY2023,2024-03-31,Jan-Mar 2024,Music,,71.2,,medium,Zacks
+Q4 FY2023,2024-03-31,Jan-Mar 2024,Pictures,406.7,30.7,7.5,medium,Sony 6-K May 2025; Zacks
+Q4 FY2023,2024-03-31,Jan-Mar 2024,ET&S,532.7,-6.4,-1.2,high,Sony 6-K May 2025
+Q4 FY2023,2024-03-31,Jan-Mar 2024,I&SS,398.5,34.7,8.7,high,Sony 6-K May 2025
+Q4 FY2024,2025-03-31,Jan-Mar 2025,G&NS,1051.3,92.7,8.8,high,Sony 6-K May 2025
+Q4 FY2024,2025-03-31,Jan-Mar 2025,Music,470.7,83.6,17.8,medium,Benzinga / Zacks
+Q4 FY2024,2025-03-31,Jan-Mar 2025,Pictures,414.6,53.5,12.9,high,Sony 6-K May 2025
+Q4 FY2024,2025-03-31,Jan-Mar 2025,ET&S,484.1,-20.4,-4.2,high,Sony 6-K May 2025
+Q4 FY2024,2025-03-31,Jan-Mar 2025,I&SS,409.0,34.5,8.4,high,Sony 6-K May 2025
+Q3 FY2025,2025-12-31,Oct-Dec 2025,G&NS,,140.8,,medium,Zacks / Finviz (sales not captured)
+Q3 FY2025,2025-12-31,Oct-Dec 2025,Music,,106.4,,medium,Zacks / Finviz
+Q3 FY2025,2025-12-31,Oct-Dec 2025,Pictures,,30.9,,medium,Zacks / Finviz
+Q3 FY2025,2025-12-31,Oct-Dec 2025,ET&S,,59.4,,medium,Zacks / Finviz
+Q3 FY2025,2025-12-31,Oct-Dec 2025,I&SS,,132.0,,medium,Zacks / Finviz
+Q4 FY2025,2026-03-31,Jan-Mar 2026,G&NS,1022.4,54.1,5.3,high,Sony Q4 FY2025 results deck
+Q4 FY2025,2026-03-31,Jan-Mar 2026,Music,570.0,,,high,Sony Q4 FY2025 results deck (OI not captured)
+Q1 FY2026,2026-06-30,Apr-Jun 2026,Music,562.0,105.9,18.8,medium,Zacks / Nasdaq (sales rounded)
+Q1 FY2026,2026-06-30,Apr-Jun 2026,Pictures,315.1,24.8,7.9,medium,Zacks / Nasdaq
+Q1 FY2026,2026-06-30,Apr-Jun 2026,ET&S,,42.6,,medium,PetaPixel
+Q2 FY2026,2026-09-30,Jul-Sep 2026,G&NS,1208.5,220.1,18.2,high,Sony Q2 FY2026 results
+Q2 FY2026,2026-09-30,Jul-Sep 2026,Music,598.4,122.8,20.5,high,Sony Q2 FY2026 results
+Q2 FY2026,2026-09-30,Jul-Sep 2026,Pictures,513.7,92.6,18.0,high,Sony Q2 FY2026 results
+Q2 FY2026,2026-09-30,Jul-Sep 2026,ET&S,567.8,64.1,11.3,high,Sony Q2 FY2026 results
+Q2 FY2026,2026-09-30,Jul-Sep 2026,I&SS,577.6,154.6,26.8,high,Sony Q2 FY2026 results

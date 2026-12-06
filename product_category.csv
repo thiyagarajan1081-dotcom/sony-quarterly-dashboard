@@ -1,0 +1,10 @@
+fiscal_year,year_end,segment,product_category,level,external_sales_yen_bn,accounting_basis,confidence,source_note
+FY2018,Mar 2019,G&NS,Digital Software and Add-on,category,1102.231,US GAAP,high,Sony 20-F FY2021 (sales to external customers by product category)
+FY2019,Mar 2020,G&NS,Digital Software and Add-on,category,1010.296,US GAAP,high,Sony 20-F FY2021
+FY2020,Mar 2021,G&NS,Digital Software and Add-on,category,1454.654,US GAAP,high,Sony 20-F FY2021
+FY2025,Mar 2026,G&NS,Digital Software and Add-on,category,2415.305,IFRS,low-medium,Third-party research brief citing SEC/IR; verify against Sony's Q4 FY2025 supplemental information
+FY2025,Mar 2026,G&NS,Network Services,category,763.126,IFRS,low-medium,Same as above
+FY2025,Mar 2026,G&NS,Hardware and Others,category,1391.622,IFRS,low-medium,Same as above
+FY2025,Mar 2026,Music,Music (total),category,2090.534,IFRS,low-medium,Same as above
+FY2025,Mar 2026,Music,Recorded Music streaming,sub-category (already inside Music total),852.672,IFRS,low-medium,Same as above; do NOT add to Music total
+FY2025,Mar 2026,Pictures,Pictures (total),category,1486.296,IFRS,low-medium,Same as above
